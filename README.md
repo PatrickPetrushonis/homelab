@@ -23,7 +23,7 @@ git submodule update --init --recursive
 ├── llm/           (submodule)  Ollama/Open WebUI stack, agent runtimes, creative RAG
 ├── nas/           (submodule)  DS220+ upgrade guide, NAS-transfer automation roadmap
 ├── system/        (submodule)  Canonical hardware/storage/network/Docker reference
-└── plex/          (submodule)  Encoder/renamer workflow (renamed from video-encoder)
+└── plex/          (submodule)  Encoder/renamer workflow
 ```
 
 ## Where to look for what
