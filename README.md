@@ -60,7 +60,7 @@ cd llm
 # make changes, commit, push — normal git workflow inside llm/ from here
 cd ..
 git add llm
-git commit -m "Changed the pinned revision of llm by updating the submodule pointer to its latest main commit."
+git commit -m "Changed the pinned revision of llm by updating each submodule pointer to its latest main commit."
 ```
 
 **Each submodule pins `main` in `.gitmodules`** — `git submodule update --remote` pulls from that branch specifically, not whatever HEAD happens to be.

@@ -44,7 +44,7 @@ case "$cmd" in
             exit 1
         fi
         git add "$name"
-        git commit -m "Bump ${name} submodule"
+        git commit -m "Changed the pinned revision of ${name} by updating each submodule pointer to its latest main commit."
         echo "Bumped and committed. Push the parent repo to publish."
         ;;
     *)
