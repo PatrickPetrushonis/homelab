@@ -64,7 +64,7 @@ declare -A SOURCE_DIRS=(
 )
 
 rm -rf "$WORK_DIR"
-mkdir -p "$WORK_DIR"
+mkdir -p -- "$WORK_DIR"
 
 COMPLETED=()
 trap '

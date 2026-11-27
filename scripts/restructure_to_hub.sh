@@ -74,8 +74,8 @@ move() {
     fi
     echo "MOVE: $old -> $new"
     if (( ! DRY_RUN )); then
-        mkdir -p "$(dirname "$new")"
-        git mv "$old" "$new"
+        mkdir -p -- "$(dirname "$new")"
+        git mv -- "$old" "$new"
     fi
 }
 
