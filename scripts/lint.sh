@@ -15,7 +15,7 @@ require() { command -v "$1" &>/dev/null || { echo "ERROR: '$1' not found on PATH
 require git
 
 if ! command -v shellcheck &>/dev/null; then
-    echo "shellcheck not found — installing via apt..."
+    echo "shellcheck not found, installing via apt..."
     sudo apt-get update -qq
     sudo apt-get install -y shellcheck
 fi
@@ -57,6 +57,6 @@ echo "------------------------------------------"
 if [[ $FAILED -eq 0 ]]; then
     echo "All repos clean (or had nothing to lint)."
 else
-    echo "$FAILED repo(s) had findings or failures — see above."
+    echo "$FAILED repo(s) had findings or failures; see above."
 fi
 exit "$FAILED"
