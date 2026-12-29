@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+if (( BASH_VERSINFO[0] < 4 )); then
+    echo "ERROR: bash 4.0+ required (current: $BASH_VERSION)" >&2
+    exit 1
+fi
+
 # Splits llm/, nas/, system/, and plex/ (renamed from video-encoder/) out of
 # the homelab repo into their own standalone repos with history preserved,
 # then re-adds each as a git submodule pointing at its new remote.
