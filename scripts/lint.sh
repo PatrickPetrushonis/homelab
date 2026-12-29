@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+if (( BASH_VERSINFO[0] < 4 )); then
+    echo "ERROR: bash 4.0+ required (current: $BASH_VERSION)" >&2
+    exit 1
+fi
+
 # Lints this repo's own scripts/, then delegates to each submodule's
 # own lint.sh if it has one. Does not scan submodule files directly -
 # each submodule owns its own lint.sh and decides what "clean" means
