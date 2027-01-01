@@ -22,7 +22,7 @@ git submodule update --init --recursive
 │   ├── lint.sh                         shellcheck across scripts — verify scope still matches post-submodule-split
 │   └── .locks/
 ├── llm/           (submodule)  Ollama/Open WebUI stack, agent runtimes, creative RAG
-├── nas/           (submodule)  DS220+ upgrade guide, NAS-transfer automation roadmap
+├── nas/           (submodule)  DS224+ upgrade guide, NAS-transfer automation roadmap
 ├── system/        (submodule)  Canonical hardware/storage/network/Docker reference
 └── plex/          (submodule)  Encoder/renamer workflow
 ```
