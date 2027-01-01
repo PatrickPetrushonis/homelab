@@ -26,6 +26,7 @@ cmd="${1:-}"
 
 case "$cmd" in
     status)
+        # shellcheck disable=SC2016  # $name is expanded by git submodule foreach, not by this shell
         git submodule foreach 'echo "--- $name ---"; git status --short --branch'
         ;;
     update-all)
@@ -36,6 +37,7 @@ case "$cmd" in
         # Submodules land in detached HEAD after clone/update by default -
         # this is expected git behavior, not a bug, but editing in that
         # state is a mistake waiting to happen.
+        # shellcheck disable=SC2016  # $name is expanded by git submodule foreach, not by this shell
         git submodule foreach 'git checkout main 2>/dev/null || echo "  (no main branch in $name - check manually)"'
         ;;
     bump)

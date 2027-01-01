@@ -128,7 +128,11 @@ process_submodule() {
     fi
 }
 
-(( DRY_RUN )) && log "[DRY RUN] no submodule will be moved and nothing will be committed" || log "[LIVE]"
+if (( DRY_RUN )); then
+    log "[DRY RUN] no submodule will be moved and nothing will be committed"
+else
+    log "[LIVE]"
+fi
 
 SUBMODULE_PATHS=()
 while read -r _ sub_path; do
