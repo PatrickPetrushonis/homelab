@@ -1,8 +1,8 @@
 # homelab
 
-Personal infrastructure hub. Four independent repos as submodules — each clonable, versioned, and pushed on its own — pinned to specific commits here.
+Personal infrastructure hub. Five independent repos as submodules — each clonable, versioned, and pushed on its own — pinned to specific commits here.
 
-**Cloning this repo requires `--recurse-submodules`, or the four subdirectories will be empty:**
+**Cloning this repo requires `--recurse-submodules`, or the five subdirectories will be empty:**
 ```bash
 git clone --recurse-submodules <this-repo-url>
 # already cloned without it?
@@ -12,7 +12,7 @@ git submodule update --init --recursive
 ```
 .
 ├── README.md                  ← this file
-├── .gitmodules                 tracks the 4 submodule URLs/branches
+├── .gitmodules                 tracks the 5 submodule URLs/branches
 ├── .gitignore                  backup archives, migration scratch dir, editor/OS cruft
 ├── scripts/
 │   ├── submodule_ctl.sh                status / update-all / checkout-branches / bump <name>
@@ -24,7 +24,8 @@ git submodule update --init --recursive
 ├── llm/           (submodule)  Ollama/Open WebUI stack, agent runtimes, creative RAG
 ├── nas/           (submodule)  Plex watchdog task, NAS-transfer automation roadmap
 ├── system/        (submodule)  Canonical hardware/storage/network/Docker reference
-└── plex/          (submodule)  Encoder/renamer workflow
+├── plex/          (submodule)  Encoder/renamer workflow
+└── raspberry-pi/  (submodule)  Pi-hole host: setup, maintenance, backup, recovery
 ```
 
 ## Where to look for what
@@ -37,9 +38,11 @@ git submodule update --init --recursive
 
 **NAS / media library** — `nas/README.md`.
 
+**Pi-hole DNS host** — `raspberry-pi/README.md`.
+
 ## Working with submodules
 
-**Check what's changed across all four:**
+**Check what's changed across all five:**
 ```bash
 ./scripts/submodule_ctl.sh status
 ```

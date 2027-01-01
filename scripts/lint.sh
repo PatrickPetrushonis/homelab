@@ -43,7 +43,7 @@ for f in "${OWN_SCRIPTS[@]}"; do
 done
 echo ""
 
-for sub in llm nas system plex; do
+for sub in llm nas system plex raspberry-pi; do
     echo "=== ${sub} ==="
     lint_path="${REPO_ROOT}/${sub}/scripts/lint.sh"
     if [[ -x "$lint_path" ]]; then

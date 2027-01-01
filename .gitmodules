@@ -14,3 +14,7 @@
 	path = llm
 	url = https://github.com/PatrickPetrushonis/llm.git
 	branch = main
+[submodule "raspberry-pi"]
+	path = raspberry-pi
+	url = https://github.com/PatrickPetrushonis/raspberry-pi.git
+	branch = main
